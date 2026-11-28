@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Title -->
+    <title>Directory of My Lab Project</title>
+    <meta charset="utf-8">
+</head>
+<body>
+    <h1>List of Lab Projects</h1>
+    <p>Name: Nurul Najihah Husna binti Zulkarnain<br>
+       Student ID: S80888<br>
+       Group: K3<br>
+       Lecturer: Dr. Ily Amalina<br>
+       GitHub Repo: <a href="https://github.com/NurulNajihahHusna/S80888_CSF3133_K3.git">Here</a></p>
+    <dl>
+        <h2>Lab 1:</h2>
+        <dd><a href="https://NurulNajihahHusna.github.io/S80888_CSF3133_K3/lab1_ExerA.html">Exercise A</a></dd>
+        <dd><a href="https://NurulNajihahHusna.github.io/S80888_CSF3133_K3/lab1_ExerB.html">Exercise B</a></dd>
+        <dd><a href="https://NurulNajihahHusna.github.io/S80888_CSF3133_K3/lab1.html">Exercise WonderBuuk</a></dd>
+        <dd><a href="https://github.com/NurulNajihahHusna/S80888_CSF3133_K3.git">Validation Screenshot</a></dd>
+    </dl>
+     
+    <dl>
+        <h2>Lab 2:</h2>
+        <dd><a href="https://github.com/NurulNajihahHusna/S80888_CSF3133_K3/blob/main/Lab2/Lab2.html">Exercise Wonderbuuk</a></dd>
+        <dd><a href="https://github.com/NurulNajihahHusna/S80888_CSF3133_K3/blob/main/Lab2/Lab2_ExerA.html">Exercise A</a></dd>
+        <dd><a href="https://github.com/NurulNajihahHusna/S80888_CSF3133_K3/blob/main/Lab2/Lab2_ExerB.html">Exercise B</a></dd>
+        <dd><a href="https://github.com/NurulNajihahHusna/S80888_CSF3133_K3/blob/main/Lab2/Lab2_ExerB2.html">Exercise B2</a></dd>
+        <dd><a href="https://github.com/NurulNajihahHusna/S80888_CSF3133_K3/blob/main/Lab2/Lab2.PNG">Validate Exercise Wonderbuuk</a></dd>
+        <dd><a href="https://github.com/NurulNajihahHusna/S80888_CSF3133_K3/blob/main/Lab2/Lab2_ExerA.PNG">Validate Exercise A</a></dd>
+        <dd><a href="https://github.com/NurulNajihahHusna/S80888_CSF3133_K3/blob/main/Lab2/Lab2_ExerB.PNG"> Validate Exercise B</a></dd>
+        <dd><a href="https://github.com/NurulNajihahHusna/S80888_CSF3133_K3/blob/main/Lab2/Lab2_ExerB2.PNG">Validate Exercise B</a></dd>
+    </dl>
+    
+    <dl>
+        <h2>Lab 3:</h2>
+        <dd><a href="https://github.com/NurulNajihahHusna/S80888_CSF3133_K3/blob/main/lab3/Lab3.html">Exercise Wonderbuuk</a></dd>
+        <dd><a href="https://github.com/NurulNajihahHusna/S80888_CSF3133_K3/blob/main/lab3/lab3_ExerA.html">Exercise A</a></dd>
+        <dd><a href="https://github.com/NurulNajihahHusna/S80888_CSF3133_K3/blob/main/lab3/lab3_ExerB.html">Exercise B</a></dd>
+        <dd><a href="https://github.com/NurulNajihahHusna/S80888_CSF3133_K3/blob/main/lab3/lab3_ExerB2.html">Exercise B2</a></dd>
+        <dd><a href="https://github.com/NurulNajihahHusna/S80888_CSF3133_K3/blob/main/lab3/Lab3.PNG">Validate Exercise Wonderbuuk</a></dd>
+        <dd><a href="https://github.com/NurulNajihahHusna/S80888_CSF3133_K3/blob/main/lab3/Lab3_ExerA.PNG">Validate Exercise A</a></dd>
+        <dd><a href="https://github.com/NurulNajihahHusna/S80888_CSF3133_K3/blob/main/lab3/Lab3_ExerB.PNG">Validate Exercise B</a></dd>
+        <dd><a href="https://github.com/NurulNajihahHusna/S80888_CSF3133_K3/blob/main/lab3/Lab3_ExerB2.PNG">Validate Exercise B2</a></dd>
+    </dl>
+
+    <dl>
+        <h2>Lab 4:</h2>
+        <dd><a href="https://github.com/NurulNajihahHusna/S80888_CSF3133_K3/blob/main/Lab4/lab4.html">Exercise wonderbuuk</a></dd>
+        <dd><a href="https://github.com/NurulNajihahHusna/S80888_CSF3133_K3/blob/main/Lab4/styleexer.css">css wonderbuuk</a></dd>
+        <dd><a href="https://github.com/NurulNajihahHusna/S80888_CSF3133_K3/blob/main/Lab4/bakery.mp4">mp4 wonderbuuk</a></dd>
+        <dd><a href="https://github.com/NurulNajihahHusna/S80888_CSF3133_K3/blob/main/Lab4/lab4.png">Validate Exercise wonderbuuk</a></dd>
+        <dd><a href="https://github.com/NurulNajihahHusna/S80888_CSF3133_K3/blob/main/Lab4/css_lab4.png">Validate css wonderbuuk</a></dd>
+        <dd><a href="https://github.com/NurulNajihahHusna/S80888_CSF3133_K3/blob/main/Lab4/lab4_exerA.html">Exercise A</a></dd>
+        <dd><a href="https://github.com/NurulNajihahHusna/S80888_CSF3133_K3/blob/main/Lab4/style.css">css Exercise A</a></dd>
+        <dd><a href="https://github.com/NurulNajihahHusna/S80888_CSF3133_K3/blob/main/Lab4/terengganu.mp4">mp4 Exercise A</a></dd>
+        <dd><a href="https://github.com/NurulNajihahHusna/S80888_CSF3133_K3/blob/main/Lab4/lab4_exerA.PNG">Validate Exercise A</a></dd>
+        <dd><a href="https://github.com/NurulNajihahHusna/S80888_CSF3133_K3/blob/main/Lab4/css_lab4_exerA.png">Validate css Exercise A</a></dd>
+        <dd><a href="https://github.com/NurulNajihahHusna/S80888_CSF3133_K3/blob/main/Lab4/lab4_exerb1.html">Exercise B</a></dd>
+        <dd><a href="https://github.com/NurulNajihahHusna/S80888_CSF3133_K3/blob/main/Lab4/cafe.css">css Exercise B</a></dd>
+        <dd><a href="https://github.com/NurulNajihahHusna/S80888_CSF3133_K3/blob/main/Lab4/lab4_exerB.PNG">Validate Exercise B</a></dd>
+        <dd><a href="https://github.com/NurulNajihahHusna/S80888_CSF3133_K3/blob/main/Lab4/css_lab4_exerB.PNG">Validate css Exercise B</a></dd>
+    </d1>
+
+    <dl>
+        <h2>Lab 5:</h2>
+        <dd><a href="https://github.com/NurulNajihahHusna/S80888_CSF3133_K3/blob/main/Lab5/umt.html">Exercise wonderbuuk</a></dd>
+        <dd><a href="https://github.com/NurulNajihahHusna/S80888_CSF3133_K3/blob/main/Lab5/umt.css">css wonderbuuk</a></dd>
+        <dd><a href="https://github.com/NurulNajihahHusna/S80888_CSF3133_K3/blob/main/Lab5/umt_lab5.PNG">Validate Exercise wonderbuuk</a></dd>
+        <dd><a href="https://github.com/NurulNajihahHusna/S80888_CSF3133_K3/blob/main/Lab5/umt_css.PNG">Validate css wonderbuuk</a></dd>
+        <dd><a href="https://github.com/NurulNajihahHusna/S80888_CSF3133_K3/blob/main/Lab5/food.html">Exercise A</a></dd>
+        <dd><a href="https://github.com/NurulNajihahHusna/S80888_CSF3133_K3/blob/main/Lab5/food.css">css Exercise A</a></dd>
+        <dd><a href="https://github.com/NurulNajihahHusna/S80888_CSF3133_K3/blob/main/Lab5/food_exerA.PNG">Validate Exercise A</a></dd>
+        <dd><a href="https://github.com/NurulNajihahHusna/S80888_CSF3133_K3/blob/main/Lab5/food_css.PNG">Validate css Exercise A</a></dd>
+        <dd><a href="https://github.com/NurulNajihahHusna/S80888_CSF3133_K3/blob/main/Lab5/shop1.html">Exercise B</a></dd>
+        <dd><a href="https://github.com/NurulNajihahHusna/S80888_CSF3133_K3/blob/main/Lab5/shop1.css">css Exercise B</a></dd>
+        <dd><a href="https://github.com/NurulNajihahHusna/S80888_CSF3133_K3/blob/main/Lab5/shop1_exerB1.PNG">Validate Exercise B</a></dd>
+        <dd><a href="https://github.com/NurulNajihahHusna/S80888_CSF3133_K3/blob/main/Lab5/shop1_css.PNG">Validate css Exercise B</a></dd>
+        <dd><a href="https://github.com/NurulNajihahHusna/S80888_CSF3133_K3/blob/main/Lab5/shop2.html">Exercise B2</a></dd>
+        <dd><a href="https://github.com/NurulNajihahHusna/S80888_CSF3133_K3/blob/main/Lab5/shop2.css">css Exercise B2</a></dd>
+	<dd><a href="https://github.com/NurulNajihahHusna/S80888_CSF3133_K3/blob/main/Lab5/shop2_exerB.PNG">Validate Exercise B2</a></dd>
+	<dd><a href="https://github.com/NurulNajihahHusna/S80888_CSF3133_K3/blob/main/Lab5/shop2_css.PNG">Validate css Exercise B2</a></dd>
+    </d1>
+
+</body>
+</html>
