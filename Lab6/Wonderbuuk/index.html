@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Teka teki</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="quiz-container">
+
+    <!-- Header -->
+    <header class="quiz-header">
+      <h1>Teka Teki</h1>
+      <p>Jom main teka teki bersama saya</p>
+    </header>
+
+    <main>
+      <!-- Section -->
+      <section class="quiz-section" aria-label="Question and Timer Section">
+        <div class="status-bar">
+          <span id="question-counter">Soalan 1/5</span>
+          <span id="timer" class="timer">Masa: 15s</span>
+        </div>
+
+        <h2 id="question-text" class="question-text">Tekan untuk mula.</h2>
+
+        <div id="options-container" class="options-container" role="radiogroup" aria-label="Answer Options"></div>
+
+        <!-- Button -->
+        <div class="controls">
+          <button type="button" id="start-btn" class="btn primary-btn">Mula</button>
+          <button type="button" id="submit-btn" class="btn success-btn" disabled>Hantar</button>
+          <button type="button" id="next-btn" class="btn secondary-btn" disabled>Soalan berikut</button>
+        </div>
+      </section>
+
+      <!-- Section -->
+      <section class="feedback-section" aria-live="polite">
+        <h3>Feedback</h3>
+        <p id="feedback-text" class="feedback-text">Teka dan hantar jawapan.</p>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="quiz-footer">
+      <p id="score-display">Markah: 0 / 0</p>
+      <p id="final-result" class="final-result"></p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
