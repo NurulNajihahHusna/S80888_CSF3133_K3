@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>EcoKampus Volunteer Day</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <nav class="side-nav" aria-label="Section Navigation">
+    <a href="#banner">Banner</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#registration">Registration</a>
+    <a href="#faq">FAQ</a>
+  </nav>
+
+  <main class="main-content">
+    <section id="banner" class="banner">
+      <img src="banner.jpg" alt="Students cleaning the beach">
+      <h1 class="banner-text">EcoKampus Volunteer Day</h1>
+    </section>
+
+    <div id="gallery">
+      <div class="slide"><img src="photo1.jpg" alt="Beach clean-up"></div>
+      <div class="slide"><img src="photo2.jpg" alt="Tree planting"></div>
+      <div class="slide"><img src="photo3.jpg" alt="Recycling booth"></div>
+    </div>
+
+    <section id="registration">
+      <h2>Volunteer Registration Progress</h2>
+      <div class="progress-container">
+        <div class="progress-bar" id="bar">0%</div>
+      </div>
+      <p id="progress-status">Current Progress: 0%</p>
+      <button type="button" id="join">Join as Volunteer</button>
+      <button type="button" id="reset-progress">Reset</button>
+    </section>
+
+    <section id="faq">
+      <h2>Frequently Asked Questions</h2>
+
+      <button type="button" class="collapsible">Who can join?</button>
+      <div class="content"><p>All UMT students are welcome.</p></div>
+
+      <button type="button" class="collapsible">Do I need to bring my own equipment?</button>
+      <div class="content"><p>Basic tools, gloves, and trash bags will be provided at the registration counter.</p></div>
+
+      <button type="button" class="collapsible">Will volunteer hours or e-certificates be given?</button>
+      <div class="content"><p>Yes, participants who complete the session will receive e-certificates and merit/volunteer records.</p></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
