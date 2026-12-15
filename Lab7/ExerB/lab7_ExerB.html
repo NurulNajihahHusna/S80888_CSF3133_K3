@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Lab 7 - Exercise B: Interactive Volunteer Portal</title>
+  <link rel="stylesheet" href="lab7_ExerB.css">
+</head>
+<body>
+  <header class="page-header">
+    <h1>EcoKampus Volunteer Roster &amp; Filter</h1>
+    <p>Register a volunteer and filter entries by name or station.</p>
+  </header>
+
+  <main class="container">
+    <section class="card" aria-labelledby="form-heading">
+      <h2 id="form-heading">Add Volunteer Entry</h2>
+      <form id="volunteer-form" novalidate>
+        <div class="form-group">
+          <label for="full-name">Full Name</label>
+          <input type="text" id="full-name" name="fullName" placeholder="e.g., Aina Sofea">
+        </div>
+
+        <div class="form-group">
+          <label for="email">Student / Campus Email</label>
+          <input type="email" id="email" name="email" placeholder="e.g., s12345@umt.edu.my">
+        </div>
+
+        <div class="form-group">
+          <label for="station">Assigned Station</label>
+          <select id="station" name="station">
+            <option value="">-- Select Station --</option>
+            <option value="Beach Clean-up">Beach Clean-up</option>
+            <option value="Tree Planting">Tree Planting</option>
+            <option value="Recycling Booth">Recycling Booth</option>
+          </select>
+        </div>
+
+        <p id="form-feedback" class="feedback" role="alert" aria-live="polite"></p>
+        <button type="submit" id="submit-btn">Add Volunteer</button>
+      </form>
+    </section>
+
+    <section class="card" aria-labelledby="roster-heading">
+      <h2 id="roster-heading">Registered Volunteers (<span id="volunteer-count">0</span>)</h2>
+
+      <div class="form-group">
+        <label for="search-input">Search by Name or Station</label>
+        <input type="search" id="search-input" placeholder="Type to filter volunteers...">
+      </div>
+
+      <ul id="volunteer-list" class="roster-list"></ul>
+      <p id="empty-state" class="muted">No matching volunteer entries to display.</p>
+    </section>
+  </main>
+
+  <script src="lab7_ExerB.js"></script>
+</body>
+</html>
