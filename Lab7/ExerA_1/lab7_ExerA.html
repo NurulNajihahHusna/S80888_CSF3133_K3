@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>EcoKampus Volunteer Day</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+    }
+
+    .banner {
+      position: relative;
+    }
+
+    .banner img {
+      width: 100%;
+      height: 300px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .banner-text {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      color: white;
+      padding: 10px 20px;
+      background-color: rgba(0, 0, 0, 0.55);
+    }
+
+    .slide {
+      display: none;
+    }
+
+    .slide img {
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .progress-container {
+      background: #e0e0e0;
+      height: 20px;
+    }
+
+    .progress-bar {
+      background: #4caf50;
+      height: 100%;
+      width: 0%;
+    }
+
+    .content {
+      display: none;
+      padding: 10px;
+      background: #f1f1f1;
+    }
+  </style>
+</head>
+<body>
+  <!-- Error 1 (Line 9): .banner used position: static instead of position: relative, preventing absolute centering of .banner-text. -->
+  <!-- Error 2 (Line 11): .banner-text used solid rgb(0, 0, 0) instead of a semi-transparent rgba color. -->
+  <!-- Error 3 (Lines 15-16): .slide img rule had broken line placement or syntax in the given snippet. -->
+  <!-- Error 4 (Line 18): .content used an invalid hex color #f1f1f13 instead of #f1f1f1. -->
+  <!-- Error 5 (Line 39): Missing '=' in slides declaration and used wrong class name "slides" instead of "slide". -->
+  <!-- Error 6 (Line 40): Invalid loop initializer syntax "let $i=0$" instead of "let i = 0". -->
+  <!-- Error 7 (Line 44): Invalid assignment syntax "$=1$" instead of "= 1". -->
+  <!-- Error 8 (Line 45): Used "slideIndex" instead of "slideIndex - 1" for 0-based array indexing. -->
+  <!-- Error 9 (Line 46): Called showSlides() immediately inside setTimeout instead of passing a callback/function reference. -->
+  <!-- Error 10 (Lines 52-54): Invalid "$" syntax, "progress += 10" placed before "let progress = 0" and wrong ID casing "Join" instead of "join". -->
+  <!-- Error 11 (Line 55): Invalid condition syntax "$<=100$" instead of "progress <= 100". -->
+  <!-- Error 12 (Line 56): Assigned numeric "progress" to style.width without "%" unit. -->
+  <!-- Error 13 (Line 58): Missing "=" in btn declaration and missing "." class selector in querySelector("collapsible"). -->
+  <!-- Error 14 (Line 61): Used assignment "=" instead of comparison "===" in if (panel.style.display = "block"). -->
+
+  <div class="banner">
+    <img src="banner.jpg" alt="Students cleaning the beach">
+    <h1 class="banner-text">EcoKampus Volunteer Day</h1>
+  </div>
+
+  <div class="slide"><img src="photo1.jpg" alt="Beach clean-up"></div>
+  <div class="slide"><img src="photo2.jpg" alt="Tree planting"></div>
+  <div class="slide"><img src="photo3.jpg" alt="Recycling booth"></div>
+
+  <h2>Volunteer Registration Progress</h2>
+  <div class="progress-container">
+    <div class="progress-bar" id="bar"></div>
+  </div>
+  <button type="button" id="join">Join as Volunteer</button>
+
+  <h2>Frequently Asked Questions</h2>
+  <button type="button" class="collapsible">Who can join?</button>
+  <div class="content"><p>All UMT students are welcome.</p></div>
+
+  <script>
+    let slideIndex = 0;
+
+    function showSlides() {
+      const slides = document.getElementsByClassName("slide");
+      for (let i = 0; i < slides.length; i++) {
+        slides[i].style.display = "none";
+      }
+      slideIndex++;
+      if (slideIndex > slides.length) {
+        slideIndex = 1;
+      }
+      if (slides.length > 0) {
+        slides[slideIndex - 1].style.display = "block";
+      }
+      setTimeout(showSlides, 3000);
+    }
+
+    showSlides();
+
+    let progress = 0;
+    const joinBtn = document.getElementById("join");
+    const bar = document.getElementById("bar");
+
+    joinBtn.addEventListener("click", function () {
+      if (progress < 100) {
+        progress += 10;
+        bar.style.width = progress + "%";
+      }
+    });
+
+    const btn = document.querySelector(".collapsible");
+    const panel = document.querySelector(".content");
+
+    btn.addEventListener("click", function () {
+      const isOpen = panel.style.display === "block";
+      panel.style.display = isOpen ? "none" : "block";
+    });
+  </script>
+</body>
+</html>
