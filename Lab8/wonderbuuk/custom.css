@@ -1,0 +1,72 @@
+/* FutureTech Solutions Custom Theme Tokens */
+:root {
+  --ft-navy: #0f172a;
+  --ft-slate: #1e293b;
+  --ft-accent: #0284c7;
+  --ft-accent-bright: #38bdf8;
+  --ft-light-muted: #cbd5e1;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  padding-top: 70px;
+  color: var(--ft-navy);
+}
+
+.text-accent {
+  color: var(--ft-accent-bright) !important;
+}
+
+.text-light-muted {
+  color: var(--ft-light-muted);
+}
+
+.section-kicker {
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ft-accent);
+}
+
+/* Navbar styling */
+.ft-navbar {
+  background-color: rgba(15, 23, 42, 0.96);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid rgba(148, 163, 184, 0.15);
+}
+
+/* Hero section */
+.ft-hero {
+  min-height: 76vh;
+  background: radial-gradient(circle at top right, rgba(56, 189, 248, 0.18), transparent 45%),
+              linear-gradient(135deg, var(--ft-navy) 0%, var(--ft-slate) 100%);
+}
+
+.ft-badge {
+  background-color: rgba(56, 189, 248, 0.16);
+  color: var(--ft-accent-bright);
+  border: 1px solid rgba(56, 189, 248, 0.35);
+  font-weight: 600;
+}
+
+.ft-stat-card {
+  background-color: rgba(15, 23, 42, 0.72);
+  border: 1px solid rgba(148, 163, 184, 0.25);
+}
+
+/* Custom accent button */
+.btn-accent {
+  background-color: var(--ft-accent-bright);
+  color: var(--ft-navy);
+  border: none;
+}
+
+.btn-accent:hover,
+.btn-accent:focus {
+  background-color: #7dd3fc;
+  color: var(--ft-navy);
+}
