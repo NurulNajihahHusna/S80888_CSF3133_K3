@@ -1,0 +1,163 @@
+/* Brand palette & Bootstrap variable overrides */
+:root {
+  --brand: #0E7490;
+  --brand-dark: #0B3C49;
+  --brand-sand: #FDF6E7;
+  --brand-accent: #F2B544;
+
+  --bs-primary: #0E7490;
+  --bs-primary-rgb: 14, 116, 144;
+  --bs-body-color: #22333B;
+  --bs-body-bg: #FFFFFF;
+  --bs-body-font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --bs-link-color: #0E7490;
+  --bs-link-hover-color: #0B3C49;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+h1, h2, h3, .navbar-brand, .section-heading {
+  font-family: "Playfair Display", Georgia, serif;
+}
+
+.section-heading {
+  position: relative;
+  display: inline-block;
+  padding-bottom: 0.45rem;
+}
+
+.section-heading::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 56px;
+  height: 3px;
+  background-color: var(--brand-accent);
+  border-radius: 2px;
+}
+
+/* Navbar & Brand Logo */
+.bg-brand-dark {
+  background-color: var(--brand-dark);
+}
+
+.navbar-brand {
+  font-size: 1.3rem;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+}
+
+.brand-logo {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.12);
+}
+
+.navbar .nav-link.active {
+  color: var(--brand-accent);
+  font-weight: 600;
+}
+
+/* Custom Branded Accent Button */
+.btn-accent {
+  background-color: var(--brand-accent);
+  border-color: var(--brand-accent);
+  color: #1A2429;
+  font-weight: 600;
+}
+
+.btn-accent:hover,
+.btn-accent:focus {
+  background-color: #E2A22E;
+  border-color: #E2A22E;
+  color: #1A2429;
+}
+
+/* Hero Carousel */
+.hero-slide {
+  min-height: 460px;
+  background-size: cover;
+  background-position: center;
+}
+
+.hero-slide-1 {
+  background-image: linear-gradient(120deg, rgba(11, 60, 73, 0.72), rgba(14, 116, 144, 0.52)),
+    linear-gradient(180deg, #0E7490 0%, #155E75 100%);
+}
+
+.hero-slide-2 {
+  background-image: linear-gradient(120deg, rgba(11, 60, 73, 0.78), rgba(20, 83, 100, 0.58)),
+    linear-gradient(135deg, #164E63 0%, #0E7490 60%, #228BE6 100%);
+}
+
+.hero-slide-3 {
+  background-image: linear-gradient(120deg, rgba(11, 60, 73, 0.75), rgba(180, 110, 20, 0.45)),
+    linear-gradient(135deg, #0B3C49 0%, #0E7490 55%, #C68B2C 100%);
+}
+
+.hero-overlay {
+  min-height: 460px;
+  padding: 3.5rem 1rem;
+}
+
+.hero-text-shadow {
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.45);
+}
+
+/* Surface & Cards */
+.bg-sand {
+  background-color: var(--brand-sand);
+}
+
+.about-visual {
+  background-color: var(--brand-sand);
+  border: 1px solid rgba(14, 116, 144, 0.14);
+}
+
+.room-card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.room-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 0.75rem 1.5rem rgba(11, 60, 73, 0.12);
+}
+
+.room-thumb {
+  height: 150px;
+  background-size: cover;
+  background-position: center;
+}
+
+.room-thumb-garden {
+  background-image: linear-gradient(to top, rgba(11, 60, 73, 0.65), rgba(14, 116, 144, 0.2)),
+    linear-gradient(135deg, #2B8A78 0%, #52B788 100%);
+}
+
+.room-thumb-sea {
+  background-image: linear-gradient(to top, rgba(11, 60, 73, 0.65), rgba(14, 116, 144, 0.2)),
+    linear-gradient(135deg, #0E7490 0%, #48CAE4 100%);
+}
+
+.room-thumb-chalet {
+  background-image: linear-gradient(to top, rgba(11, 60, 73, 0.65), rgba(14, 116, 144, 0.2)),
+    linear-gradient(135deg, #0B3C49 0%, #E09F3E 100%);
+}
+
+/* Footer */
+.footer-link {
+  color: rgba(255, 255, 255, 0.78);
+  text-decoration: none;
+}
+
+.footer-link:hover {
+  color: var(--brand-accent);
+  text-decoration: underline;
+}
