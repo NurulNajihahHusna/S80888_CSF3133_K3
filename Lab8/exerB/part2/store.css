@@ -1,0 +1,76 @@
+/* 1. Brand variables, heading font, and paragraph spacing */
+:root {
+  --bs-primary: #FF5722;
+  --bs-primary-rgb: 255, 87, 34;
+  --bs-body-font-family: "Plus Jakarta Sans", Arial, sans-serif;
+}
+
+h1, h2, h3, .navbar-brand {
+  font-family: "Space Grotesk", sans-serif;
+}
+
+p {
+  line-height: 1.6;
+}
+
+/* 2. Navigation bar and active link styling */
+.navbar-brand {
+  font-size: 1.4rem;
+  font-weight: 700;
+  text-align: center;
+}
+
+.navbar .nav-link.active {
+  color: #FF8A65;
+  font-weight: 600;
+}
+
+/* 3. Hero header with cover background */
+.store-hero {
+  min-height: 400px;
+  background-image: linear-gradient(120deg, rgba(15, 23, 34, 0.86), rgba(30, 41, 59, 0.72)),
+    linear-gradient(135deg, #1E293B 0%, #FF5722 100%);
+  background-size: cover;
+  background-position: center;
+}
+
+/* 4. Product card styling, hover lift, and visual thumbnails */
+.card {
+  margin-bottom: 20px;
+  border-radius: 10px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15);
+}
+
+.product-thumb {
+  height: 140px;
+  background-size: cover;
+  background-position: center;
+}
+
+.product-thumb-mouse {
+  background-image: linear-gradient(to top, rgba(15, 23, 34, 0.65), transparent),
+    linear-gradient(135deg, #334155 0%, #64748B 100%);
+}
+
+.product-thumb-hub {
+  background-image: linear-gradient(to top, rgba(15, 23, 34, 0.65), transparent),
+    linear-gradient(135deg, #9A3412 0%, #FF5722 100%);
+}
+
+.product-thumb-stand {
+  background-image: linear-gradient(to top, rgba(15, 23, 34, 0.65), transparent),
+    linear-gradient(135deg, #1E3A8A 0%, #0284C7 100%);
+}
+
+/* 5. Footer styling */
+.store-footer {
+  background-color: #212529;
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+}
