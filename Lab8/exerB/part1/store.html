@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TechZone Gadget Store</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/theme.css">
+</head>
+<body>
+  <!-- Error 1 (store.html, Line 6): rel="stylesheets" -> rel="stylesheet" -->
+  <!-- Error 2 (store.html, Lines 6-9): Reordered stylesheets, fixed bootstrap.min.css typo, and moved script before </body> -->
+  <!-- Error 3 (store.html, Line 4): Added missing mobile viewport meta tag -->
+  <!-- Error 4 (store.html, Lines 11-25): Added navbar-expand-lg and updated data-bs-toggle / data-bs-target -->
+  <!-- Error 5 (store.html, Line 14): Added missing '>' to closing </span> tag -->
+  <!-- Error 6 (store.html, Line 26): Wrapped #home .row inside a .container -->
+  <!-- Error 7 (store.html, Line 27): Replaced invalid col-md-13 with col-12 -->
+  <!-- Error 8 (store.html, Line 30): Added .img-fluid and alt attribute to hero image -->
+  <!-- Error 9 (store.html, Lines 33-63): Wrapped product cards inside a .row and fixed btn-primary-btn to btn-primary -->
+  <!-- Error 10 (store.html, Line 68): Fixed form-controls to form-control -->
+  <!-- Error 11 (css/theme.css, Line 1): root -> :root -->
+  <!-- Error 12 (css/theme.css, Lines 2-3): Added missing semicolons to CSS variables -->
+  <!-- Error 13 (css/theme.css, Line 7): text-align: centre -> text-align: center -->
+  <!-- Error 14 (css/theme.css, Lines 10-11): Added missing semicolons to .card properties -->
+  <!-- Error 15 (css/theme.css, Lines 13-15): .card:hovered -> .card:hover and fixed box-shadow rgba -->
+
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+      <a class="navbar-brand" href="#">TechZone</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu"
+        aria-controls="menu" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#products">Products</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <div class="container">
+    <div class="row" id="home">
+      <div class="col-12">
+        <h1>Welcome to TechZone</h1>
+        <p>Gadgets for students, at student prices.</p>
+        <img src="assets/images/hero.jpg" class="img-fluid" alt="TechZone student gadgets showcase">
+      </div>
+    </div>
+  </div>
+
+  <div class="container" id="products">
+    <h2>Our Products</h2>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="card">
+          <div class="card-body">
+            <h5 class="card-title">Wireless Mouse</h5>
+            <p class="card-text">RM 39.00</p>
+            <a href="#" class="btn btn-primary">Add to Cart</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card">
+          <div class="card-body">
+            <h5 class="card-title">USB-C Hub</h5>
+            <p class="card-text">RM 89.00</p>
+            <a href="#" class="btn btn-primary">Add to Cart</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card">
+          <div class="card-body">
+            <h5 class="card-title">Laptop Stand</h5>
+            <p class="card-text">RM 59.00</p>
+            <a href="#" class="btn btn-primary">Add to Cart</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="container">
+    <form>
+      <h2 id="contact">Contact Us</h2>
+      <div class="mb-3">
+        <label for="name" class="form-label">Name</label>
+        <input type="text" class="form-control" id="name">
+      </div>
+      <div class="mb-3">
+        <label for="email" class="form-label">Email</label>
+        <input type="text" class="form-control" id="email">
+      </div>
+      <button type="submit" class="btn btn-primary">Send</button>
+    </form>
+  </div>
+
+  <footer>
+    <p>&copy; 2026 TechZone Gadget Store</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
